@@ -139,7 +139,7 @@
 
             <p>
               I also build my own things. I co-founded <strong>NexVox AI</strong>, where I am
-              CTO, and founded <strong>Crested Haus</strong> &mdash; and under Crested Haus I
+              CTO, and founded <strong>Crested Haus</strong> - and under Crested Haus I
               am building Katale AI, a WhatsApp bot that takes payments and manages stock by
               text or voice note. None of it is incidental to the day job: it is where I find
               out what actually survives contact with users.
@@ -147,7 +147,7 @@
 
             <p class="pullquote">
               Shipping a model is the easy part. Being able to say honestly how well it
-              works and where it fails is the hard part &mdash; and most of the interesting
+              works and where it fails is the hard part - and most of the interesting
               questions in AI safety start exactly there.
             </p>
 
@@ -157,14 +157,14 @@
               come with it: how to detect bias in a translation system, how to evaluate one
               honestly when it will be used in a medical or legal setting, and what alignment
               means across cultures rather than within one. In practice that means building
-              evaluation harnesses &mdash; BLEU, chrF, COMET &mdash; so there is a real
+              evaluation harnesses - BLEU, chrF, COMET - so there is a real
               number to argue with instead of a demo. I am now starting research at the
               Makerere Safe Intelligence Lab on agentic AI, finance, and what AI safety
               means in African contexts specifically.
             </p>
 
             <p>
-              I write about this as well. Not polished retrospectives &mdash; more the
+              I write about this as well. Not polished retrospectives - more the
               notes I would have wanted when I started: what breaks when you point a model
               trained on English at a language with a fraction of the data, why evaluation
               is harder than it looks, and what AI safety means when you are the person
@@ -175,7 +175,7 @@
             <p>
               Before this I built enterprise CRM systems at Pahappa, applied computer vision
               to health datasets at Emergent AI, and worked on crop-disease detection at the
-              Makerere AI Lab &mdash; which became my first two publications.
+              Makerere AI Lab - which became my first two publications.
             </p>
           </div>
 
@@ -230,7 +230,7 @@
           <article class="case reveal">
             <div>
               <p class="case__index">01 / Open source</p>
-              <h3 class="case__title">Lingua Atlas &mdash; which languages does AI actually serve?</h3>
+              <h3 class="case__title">Lingua Atlas - which languages does AI actually serve?</h3>
               <p class="case__context">Rust &middot; Apache-2.0 &middot; open to contributors</p>
               <div class="tags">
                 <span class="tag">Rust</span>
@@ -254,7 +254,7 @@
                 <dt>What I did</dt>
                 <dd>Built a graph linking Glottolog's language family tree to every model and
                     dataset published for those languages on Hugging Face, in one queryable
-                    file. Written in Rust with Relate embedded as a library &mdash; no server,
+                    file. Written in Rust with Relate embedded as a library - no server,
                     no driver, no network hop. Commercial usability is resolved by walking each
                     model's full <em>derived-from</em> chain to its root, so a clear licence
                     sitting on a restricted base is caught rather than trusted.</dd>
@@ -262,7 +262,7 @@
               <div class="case__block">
                 <dt>Outcome</dt>
                 <dd><strong>8,623 languages, 16,809 models and 7,720 datasets across 714,856
-                    relationships</strong> &mdash; and a measurable finding: listings overstate
+                    relationships</strong> - and a measurable finding: listings overstate
                     usable coverage six- to nine-fold. 87&percnt; of Uganda's languages appear on
                     some speech-recognition model card; 12&percnt; have a targeted model whose
                     whole licence chain clears commercial use. The repository is public and open
@@ -284,8 +284,8 @@
           <article class="case reveal">
             <div>
               <p class="case__index">02 / Payments infrastructure</p>
-              <h3 class="case__title">Moja Soko &mdash; cross-border B2B payment orchestration</h3>
-              <p class="case__context">Moja Remit &middot; 2026 &ndash; present</p>
+              <h3 class="case__title">Moja Soko - cross-border B2B payment orchestration</h3>
+              <p class="case__context">Moja Remit &middot; 2026 - present</p>
               <div class="tags">
                 <span class="tag">NestJS</span>
                 <span class="tag">TypeScript</span>
@@ -299,15 +299,15 @@
             <dl class="case__body">
               <div class="case__block">
                 <dt>Problem</dt>
-                <dd>Cross-border B2B trade runs on invoices, FX and settlement spread across providers that agree on nothing &mdash; and the platform has to orchestrate all of it without ever holding the money itself.</dd>
+                <dd>Cross-border B2B trade runs on invoices, FX and settlement spread across providers that agree on nothing - and the platform has to orchestrate all of it without ever holding the money itself.</dd>
               </div>
               <div class="case__block">
                 <dt>What I did</dt>
-                <dd>Integration engineering on Moja Core, the NestJS and PostgreSQL backend behind the platform. External providers &mdash; payments, banking, marketplace sourcing, KYC and identity &mdash; sit behind typed adapter interfaces, so none of them leak into the domain. Financial state changes only through verified, signed, deduplicated webhooks and a transactional outbox, never from a browser request.</dd>
+                <dd>Integration engineering on Moja Core, the NestJS and PostgreSQL backend behind the platform. External providers - payments, banking, marketplace sourcing, KYC and identity - sit behind typed adapter interfaces, so none of them leak into the domain. Financial state changes only through verified, signed, deduplicated webhooks and a transactional outbox, never from a browser request.</dd>
               </div>
               <div class="case__block">
                 <dt>Outcome</dt>
-                <dd><strong>A non-custodial sourcing, invoicing and payment-orchestration platform running on a deployed preview</strong>, with money held as integer minor units and FX rates as scaled integers &mdash; arithmetic in BigInt, rounded once, never a float.</dd>
+                <dd><strong>A non-custodial sourcing, invoicing and payment-orchestration platform running on a deployed preview</strong>, with money held as integer minor units and FX rates as scaled integers - arithmetic in BigInt, rounded once, never a float.</dd>
               </div>
               <div class="case__links">
                 <a class="link-arrow" href="https://mojasoko.com/" target="_blank" rel="noopener">
@@ -321,7 +321,7 @@
           <article class="case reveal">
             <div>
               <p class="case__index">03 / Agentic AI</p>
-              <h3 class="case__title">Katale AI &mdash; an agent that handles money without touching it</h3>
+              <h3 class="case__title">Katale AI - an agent that handles money without touching it</h3>
               <p class="case__context">Crested Haus &middot; WhatsApp voice commerce agent</p>
               <div class="tags">
                 <span class="tag">TypeScript</span>
@@ -336,7 +336,7 @@
             <dl class="case__body">
               <div class="case__block">
                 <dt>Problem</dt>
-                <dd>Small merchants here sell through conversations, not storefronts. Orders arrive as voice notes, totals are done by hand, and nobody knows the week's revenue without scrolling the chat. The obvious fix &mdash; put a language model on WhatsApp &mdash; is also the obvious way to lose money.</dd>
+                <dd>Small merchants here sell through conversations, not storefronts. Orders arrive as voice notes, totals are done by hand, and nobody knows the week's revenue without scrolling the chat. The obvious fix - put a language model on WhatsApp - is also the obvious way to lose money.</dd>
               </div>
               <div class="case__block">
                 <dt>What I did</dt>
@@ -344,7 +344,7 @@
               </div>
               <div class="case__block">
                 <dt>Outcome</dt>
-                <dd><strong>Live against PayPal Sandbox, with English text and voice commerce verified end to end</strong> &mdash; orders, payments, shipment tracking, dispute evidence and merchant analytics, all driven from a WhatsApp thread.</dd>
+                <dd><strong>Live against PayPal Sandbox, with English text and voice commerce verified end to end</strong> - orders, payments, shipment tracking, dispute evidence and merchant analytics, all driven from a WhatsApp thread.</dd>
               </div>
               <div class="case__links">
                 <a class="link-arrow" href="https://kataleai.space" target="_blank" rel="noopener">
@@ -359,7 +359,7 @@
             <div>
               <p class="case__index">04 / Production ML</p>
               <h3 class="case__title">Serving Sunbird's low-resource models</h3>
-              <p class="case__context">Sunbird AI &middot; 2023 &ndash; present</p>
+              <p class="case__context">Sunbird AI &middot; 2023 - present</p>
               <div class="tags">
                 <span class="tag">Python</span>
                 <span class="tag">PyTorch</span>
@@ -372,7 +372,7 @@
             <dl class="case__body">
               <div class="case__block">
                 <dt>Problem</dt>
-                <dd>Translation and speech recognition models for Ugandan languages were strong in evaluation but had no path to real users &mdash; no serving layer, no pipeline, no way to know when they degraded.</dd>
+                <dd>Translation and speech recognition models for Ugandan languages were strong in evaluation but had no path to real users - no serving layer, no pipeline, no way to know when they degraded.</dd>
               </div>
               <div class="case__block">
                 <dt>What I did</dt>
@@ -407,7 +407,7 @@
             <dl class="case__body">
               <div class="case__block">
                 <dt>Problem</dt>
-                <dd>Speech translation assumes abundant paired audio and text. For Luganda that assumption does not hold, and the safety questions &mdash; bias, mistranslation in medical or legal settings &mdash; get harder, not easier, when data is scarce.</dd>
+                <dd>Speech translation assumes abundant paired audio and text. For Luganda that assumption does not hold, and the safety questions - bias, mistranslation in medical or legal settings - get harder, not easier, when data is scarce.</dd>
               </div>
               <div class="case__block">
                 <dt>What I did</dt>
@@ -454,7 +454,7 @@
             <p class="area__role">Co-founder &amp; CTO</p>
             <h3 class="area__title">NexVox AI</h3>
             <p class="area__body">
-              AI voice agents for African markets, reachable on an ordinary phone call &mdash; no app, no
+              AI voice agents for African markets, reachable on an ordinary phone call - no app, no
               internet, no smartphone needed. The agents run over GSM networks and work on feature phones,
               with models fine-tuned for African languages.
             </p>
@@ -473,7 +473,7 @@
             <p class="area__role">Founder</p>
             <h3 class="area__title">Crested Haus</h3>
             <p class="area__body">
-              A platform for building public pages &mdash; for creators, shops and restaurants &mdash; with
+              A platform for building public pages - for creators, shops and restaurants - with
               WhatsApp ordering, QR menus for tables, a public directory and click analytics. FastAPI
               backend, slug-based mini-sites, crafted in Kampala. It is also where
               <a href="#work">Katale AI</a> is being built.
