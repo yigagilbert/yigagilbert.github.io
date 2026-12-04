@@ -5,8 +5,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <title>Research — Gilbert Yiga</title>
-  <meta name="description" content="Gilbert Yiga's research at the Makerere Safe Intelligence Lab: agentic AI, finance, and what AI safety means in African contexts — grounded in payments and speech systems that run in production.">
+  <title>Research - Gilbert Yiga</title>
+  <meta name="description" content="Gilbert Yiga's research at the Makerere Safe Intelligence Lab: agentic AI, finance, and what AI safety means in African contexts - grounded in payments and speech systems that run in production.">
   <meta name="author" content="Gilbert Yiga">
   <link rel="canonical" href="https://yigagilbert.github.io/research.html">
   <meta name="theme-color" content="#0d7a6b" media="(prefers-color-scheme: light)">
@@ -14,7 +14,7 @@
 
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://yigagilbert.github.io/research.html">
-  <meta property="og:title" content="Research — Gilbert Yiga">
+  <meta property="og:title" content="Research - Gilbert Yiga">
   <meta property="og:description" content="Agentic AI, finance, and what AI safety means in African contexts. Research at the Makerere Safe Intelligence Lab.">
   <meta property="og:image" content="https://yigagilbert.github.io/img/gilbert-yiga.jpg">
   <meta name="twitter:card" content="summary_large_image">
@@ -73,7 +73,7 @@
             <p>
               My M.Sc. work is a direct Luganda-to-English speech-to-speech translation
               system, built on parameter-efficient adaptation of multimodal models. The
-              dissertation is in for examination. The interesting part is not the pipeline — it is that almost every
+              dissertation is in for examination. The interesting part is not the pipeline - it is that almost every
               assumption modern speech translation rests on fails here. There is no large
               paired corpus. There is no established benchmark. The models that work well
               elsewhere were trained on data that does not include this language at all.
@@ -89,7 +89,7 @@
               So the work runs in two directions at once. One is adaptation: taking
               architectures like <strong>Wav2Vec</strong> and <strong>Whisper</strong> and
               making them work under conditions they were never designed for. The other is
-              evaluation and safety — building the frameworks that tell you honestly how
+              evaluation and safety - building the frameworks that tell you honestly how
               good a system is, and detecting the ways it fails.
             </p>
 
@@ -194,6 +194,17 @@
             would rather examine the failure modes of systems I am actually building than
             inherit someone else's threat model wholesale.
           </p>
+
+          <p>
+            Some of this is measurement before it is mitigation. I built
+            <a href="https://github.com/yigagilbert/lingua-atlas" target="_blank" rel="noopener">Lingua
+            Atlas</a> because I kept needing an answer to a prior question: which languages does
+            AI actually serve, on terms someone could build on? It links Glottolog's family tree
+            to the models and datasets published on Hugging Face and resolves each model's
+            licence chain to its root. For the three countries I checked, published listings
+            overstate usable coverage six- to nine-fold. You cannot reason about whether a system
+            is safe for a language until you know whether anything serves that language at all.
+          </p>
         </div>
       </div>
     </section>
@@ -278,6 +289,21 @@
         </div>
 
         <div class="areas">
+
+          <article class="area">
+            <p class="area__num">Lingua Atlas</p>
+            <h3 class="area__title">Measuring what AI actually covers</h3>
+            <p class="area__body">
+              An open-source graph linking Glottolog's language family tree to the models and
+              datasets published for those languages on Hugging Face, so coverage can be
+              counted rather than claimed. Each model's licence chain is walked to its root.
+              Rust, Apache-2.0, open to contributors.
+              <br><br>
+              <a class="link-arrow" href="https://github.com/yigagilbert/lingua-atlas" target="_blank" rel="noopener">github.com/yigagilbert/lingua-atlas
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M7 17L17 7M17 7H8M17 7v9"/></svg>
+              </a>
+            </p>
+          </article>
 
           <article class="area">
             <p class="area__num">Sunbird AI</p>

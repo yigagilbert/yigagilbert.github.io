@@ -5,7 +5,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <title>Gilbert Yiga — Machine Learning Engineer</title>
+  <title>Gilbert Yiga - Machine Learning Engineer</title>
   <meta name="description" content="Gilbert Yiga is a machine learning engineer in Kampala, Uganda. He builds production ML at Sunbird AI, works on payments integration at Moja Remit, researches AI safety at the Makerere Safe Intelligence Lab, and founded NexVox AI and Crested Haus.">
   <meta name="author" content="Gilbert Yiga">
   <link rel="canonical" href="https://yigagilbert.github.io/">
@@ -14,8 +14,8 @@
 
   <meta property="og:type" content="profile">
   <meta property="og:url" content="https://yigagilbert.github.io/">
-  <meta property="og:title" content="Gilbert Yiga — Machine Learning Engineer">
-  <meta property="og:description" content="I build machine learning systems for low-resource African languages and run them in production. I write about AI safety and how you evaluate a system before it meets real users.">
+  <meta property="og:title" content="Gilbert Yiga - Machine Learning Engineer">
+  <meta property="og:description" content="I build machine learning systems and the software that runs them in production. I write about AI safety and how you evaluate a system before it meets real users.">
   <meta property="og:image" content="https://yigagilbert.github.io/img/gilbert-yiga.jpg">
   <meta property="og:image:alt" content="Portrait of Gilbert Yiga">
   <meta name="twitter:card" content="summary_large_image">
@@ -81,9 +81,9 @@
       <div class="wrap">
         <div class="hero__grid">
           <div>
-            <p class="eyebrow">Machine Learning Engineer · Kampala, Uganda</p>
+            <p class="eyebrow">Machine Learning &amp; Software Engineer · Kampala, Uganda</p>
             <h1 class="hero__name">Gilbert Yiga</h1>
-            <p class="hero__role">I build AI systems for <em>low-resource African countries</em>, and run them in production.</p>
+            <p class="hero__role">I build machine learning systems and the <em>software that runs them in production</em>.</p>
             <p class="hero__bio">
               The part that interests me most is what comes after the model works:
               whether it is safe enough to trust where it will actually be used, and how
@@ -229,7 +229,61 @@
 
           <article class="case reveal">
             <div>
-              <p class="case__index">01 / Payments infrastructure</p>
+              <p class="case__index">01 / Open source</p>
+              <h3 class="case__title">Lingua Atlas &mdash; which languages does AI actually serve?</h3>
+              <p class="case__context">Rust &middot; Apache-2.0 &middot; open to contributors</p>
+              <div class="tags">
+                <span class="tag">Rust</span>
+                <span class="tag">Relate (Neo4j)</span>
+                <span class="tag">Cypher</span>
+                <span class="tag">Graph databases</span>
+                <span class="tag">Open data</span>
+                <span class="tag">CLI</span>
+              </div>
+            </div>
+            <dl class="case__body">
+              <div class="case__block">
+                <dt>Problem</dt>
+                <dd>Model cards list the languages a model supports, and researchers and funders
+                    read those lists as coverage. A listing is not coverage: a model may name
+                    1,600 languages and serve none of them well, or carry a permissive licence
+                    that its base models quietly contradict. Nobody could answer which of the
+                    world's languages AI actually serves on terms you could build on.</dd>
+              </div>
+              <div class="case__block">
+                <dt>What I did</dt>
+                <dd>Built a graph linking Glottolog's language family tree to every model and
+                    dataset published for those languages on Hugging Face, in one queryable
+                    file. Written in Rust with Relate embedded as a library &mdash; no server,
+                    no driver, no network hop. Commercial usability is resolved by walking each
+                    model's full <em>derived-from</em> chain to its root, so a clear licence
+                    sitting on a restricted base is caught rather than trusted.</dd>
+              </div>
+              <div class="case__block">
+                <dt>Outcome</dt>
+                <dd><strong>8,623 languages, 16,809 models and 7,720 datasets across 714,856
+                    relationships</strong> &mdash; and a measurable finding: listings overstate
+                    usable coverage six- to nine-fold. 87&percnt; of Uganda's languages appear on
+                    some speech-recognition model card; 12&percnt; have a targeted model whose
+                    whole licence chain clears commercial use. The repository is public and open
+                    to contributions.</dd>
+              </div>
+              <div class="case__links">
+                <a class="link-arrow" href="https://github.com/yigagilbert/lingua-atlas" target="_blank" rel="noopener">
+                  github.com/yigagilbert/lingua-atlas
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M7 17L17 7M17 7H8M17 7v9"/></svg>
+                </a>
+                <a class="link-arrow" href="https://youtu.be/i_FIPlIXu8U" target="_blank" rel="noopener">
+                  Watch the walkthrough
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M7 17L17 7M17 7H8M17 7v9"/></svg>
+                </a>
+              </div>
+            </dl>
+          </article>
+
+          <article class="case reveal">
+            <div>
+              <p class="case__index">02 / Payments infrastructure</p>
               <h3 class="case__title">Moja Soko &mdash; cross-border B2B payment orchestration</h3>
               <p class="case__context">Moja Remit &middot; 2026 &ndash; present</p>
               <div class="tags">
@@ -266,7 +320,7 @@
 
           <article class="case reveal">
             <div>
-              <p class="case__index">02 / Agentic AI</p>
+              <p class="case__index">03 / Agentic AI</p>
               <h3 class="case__title">Katale AI &mdash; an agent that handles money without touching it</h3>
               <p class="case__context">Crested Haus &middot; WhatsApp voice commerce agent</p>
               <div class="tags">
@@ -303,7 +357,7 @@
 
           <article class="case reveal">
             <div>
-              <p class="case__index">03 / Production ML</p>
+              <p class="case__index">04 / Production ML</p>
               <h3 class="case__title">Serving Sunbird's low-resource models</h3>
               <p class="case__context">Sunbird AI &middot; 2023 &ndash; present</p>
               <div class="tags">
@@ -339,7 +393,7 @@
 
           <article class="case reveal">
             <div>
-              <p class="case__index">04 / Research</p>
+              <p class="case__index">05 / Research</p>
               <h3 class="case__title">Speech-to-speech translation for Luganda</h3>
               <p class="case__context">Makerere University &middot; M.Sc. dissertation</p>
               <div class="tags">
@@ -456,7 +510,7 @@
                 <h4 class="entry__role">Systems Integration Engineer</h4>
                 <p class="entry__meta">
                   <span class="entry__org">Moja Remit</span>
-                  <span class="entry__dates">Oct 2026 — present</span>
+                  <span class="entry__dates">Oct 2026 - present</span>
                 </p>
                 <ul class="entry__points">
                   <li>Integration engineering on Moja Soko, a non-custodial cross-border B2B sourcing, invoicing and payment-orchestration platform.</li>
@@ -469,7 +523,7 @@
                 <h4 class="entry__role">Google DeepMind Fellow</h4>
                 <p class="entry__meta">
                   <span class="entry__org">Makerere University</span>
-                  <span class="entry__dates">2024 — 2026</span>
+                  <span class="entry__dates">2024 - 2026</span>
                 </p>
                 <ul class="entry__points">
                   <li>Developing an end-to-end speech-to-speech translation system for Luganda.</li>
@@ -483,7 +537,7 @@
                 <h4 class="entry__role">Software Engineer</h4>
                 <p class="entry__meta">
                   <span class="entry__org">Sunbird AI</span>
-                  <span class="entry__dates">Nov 2023 — present</span>
+                  <span class="entry__dates">Nov 2023 - present</span>
                 </p>
                 <ul class="entry__points">
                   <li>Designed and deployed production ML serving real-time translation and speech inference.</li>
@@ -497,7 +551,7 @@
                 <h4 class="entry__role">Machine Learning Engineer, part-time</h4>
                 <p class="entry__meta">
                   <span class="entry__org">Emergent AI</span>
-                  <span class="entry__dates">Apr 2024 — Feb 2025</span>
+                  <span class="entry__dates">Apr 2024 - Feb 2025</span>
                 </p>
                 <ul class="entry__points">
                   <li>Applied ML and computer vision to health-sector datasets.</li>
@@ -510,7 +564,7 @@
                 <h4 class="entry__role">Software Developer</h4>
                 <p class="entry__meta">
                   <span class="entry__org">Pahappa Ltd</span>
-                  <span class="entry__dates">Aug 2022 — Oct 2023</span>
+                  <span class="entry__dates">Aug 2022 - Oct 2023</span>
                 </p>
                 <ul class="entry__points">
                   <li>Developed enterprise CRM systems supporting business operations at scale.</li>
@@ -523,7 +577,7 @@
                 <h4 class="entry__role">Machine Learning Engineer, intern</h4>
                 <p class="entry__meta">
                   <span class="entry__org">AI Lab, Makerere University</span>
-                  <span class="entry__dates">Nov 2021 — May 2022</span>
+                  <span class="entry__dates">Nov 2021 - May 2022</span>
                 </p>
                 <ul class="entry__points">
                   <li>Developed predictive computer vision models for agricultural disease detection.</li>
@@ -563,13 +617,13 @@
               <article class="entry">
                 <h4 class="entry__role">Certifications</h4>
                 <p class="entry__meta">
-                  <span class="entry__dates">2021 — 2024</span>
+                  <span class="entry__dates">2021 - 2024</span>
                 </p>
                 <ul class="entry__points">
-                  <li>Machine Learning in Production — 2024</li>
-                  <li>Text Classification with NLP — 2024</li>
-                  <li>Human Research Protection Training, US HHS — 2024</li>
-                  <li>Mobile Development with Flutter — 2022</li>
+                  <li>Machine Learning in Production - 2024</li>
+                  <li>Text Classification with NLP - 2024</li>
+                  <li>Human Research Protection Training, US HHS - 2024</li>
+                  <li>Mobile Development with Flutter - 2022</li>
                 </ul>
               </article>
 
@@ -592,7 +646,10 @@
             <h3 class="skillset__title">Languages &amp; databases</h3>
             <div class="skillset__list">
               <span class="tag">Python</span>
+              <span class="tag">Rust</span>
               <span class="tag">SQL</span>
+              <span class="tag">Cypher</span>
+              <span class="tag">Graph databases</span>
               <span class="tag">TypeScript</span>
               <span class="tag">JavaScript</span>
               <span class="tag">Java</span>
@@ -693,7 +750,7 @@
         <h2 class="section-title">Let's talk</h2>
         <a class="contact__mail" href="mailto:gilbertyiga15@gmail.com">gilbertyiga15@gmail.com</a>
         <p class="contact__note">
-          Open to machine learning engineering roles and collaborations — particularly
+          Open to machine learning engineering roles and collaborations - particularly
           anything involving African languages, speech, or evaluating a system before it
           meets real users. Always glad to talk about AI safety.
         </p>
