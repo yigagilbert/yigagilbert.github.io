@@ -1,4 +1,4 @@
-/* Gilbert Yiga — progressive enhancement only. The page works without this file. */
+/* Gilbert Yiga - progressive enhancement only. The page works without this file. */
 
 (function () {
   "use strict";

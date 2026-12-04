@@ -5,8 +5,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <title>Research — Gilbert Yiga</title>
-  <meta name="description" content="Gilbert Yiga's research at the Makerere Safe Intelligence Lab: agentic AI, finance, and what AI safety means in African contexts — grounded in payments and speech systems that run in production.">
+  <title>Research - Gilbert Yiga</title>
+  <meta name="description" content="Gilbert Yiga's research at the Makerere Safe Intelligence Lab: agentic AI, finance, and what AI safety means in African contexts - grounded in payments and speech systems that run in production.">
   <meta name="author" content="Gilbert Yiga">
   <link rel="canonical" href="https://yigagilbert.github.io/research.html">
   <meta name="theme-color" content="#0d7a6b" media="(prefers-color-scheme: light)">
@@ -14,7 +14,7 @@
 
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://yigagilbert.github.io/research.html">
-  <meta property="og:title" content="Research — Gilbert Yiga">
+  <meta property="og:title" content="Research - Gilbert Yiga">
   <meta property="og:description" content="Agentic AI, finance, and what AI safety means in African contexts. Research at the Makerere Safe Intelligence Lab.">
   <meta property="og:image" content="https://yigagilbert.github.io/img/gilbert-yiga.jpg">
   <meta name="twitter:card" content="summary_large_image">
@@ -51,7 +51,7 @@
         <p class="eyebrow">AI safety &amp; research</p>
         <h1 class="page-hero__title">What it takes to trust a translation system</h1>
         <p class="page-hero__lede">
-          I build production systems for a living &mdash; machine learning at Sunbird AI,
+          I build production systems for a living - machine learning at Sunbird AI,
           payments integration at Moja Remit. At Makerere University I study whether systems
           like them are safe enough to put in front of people, and I am joining the
           <a href="https://maksil.net" target="_blank" rel="noopener">Makerere Safe
@@ -73,7 +73,7 @@
             <p>
               My M.Sc. work is a direct Luganda-to-English speech-to-speech translation
               system, built on parameter-efficient adaptation of multimodal models. The
-              dissertation is in for examination. The interesting part is not the pipeline — it is that almost every
+              dissertation is in for examination. The interesting part is not the pipeline - it is that almost every
               assumption modern speech translation rests on fails here. There is no large
               paired corpus. There is no established benchmark. The models that work well
               elsewhere were trained on data that does not include this language at all.
@@ -81,15 +81,15 @@
 
             <p class="pullquote">
               A translation system that is 90% right is a convenience in one setting and a
-              hazard in another. Knowing which one you have built &mdash; and being able to
-              prove it &mdash; is the part of this work I care most about.
+              hazard in another. Knowing which one you have built - and being able to
+              prove it - is the part of this work I care most about.
             </p>
 
             <p>
               So the work runs in two directions at once. One is adaptation: taking
               architectures like <strong>Wav2Vec</strong> and <strong>Whisper</strong> and
               making them work under conditions they were never designed for. The other is
-              evaluation and safety — building the frameworks that tell you honestly how
+              evaluation and safety - building the frameworks that tell you honestly how
               good a system is, and detecting the ways it fails.
             </p>
 
@@ -160,7 +160,7 @@
           </p>
 
           <p>
-            The first is <strong>agentic AI</strong> &mdash; systems that do not merely answer
+            The first is <strong>agentic AI</strong> - systems that do not merely answer
             but act: calling tools, moving money, taking steps on someone's behalf. The second
             is <strong>finance</strong>, which is where my working days already go: the
             integration layer of a cross-border B2B payments platform at Moja Remit, and
@@ -187,12 +187,23 @@
 
           <p>
             That is one design, arrived at defensively. Whether it is the <em>right</em> design
-            &mdash; how much autonomy such an agent should have, how you would measure whether
+            - how much autonomy such an agent should have, how you would measure whether
             the guardrails hold, what failure looks like when the user is speaking a
-            low-resource language &mdash; is exactly what I want to study. Most safety research
+            low-resource language - is exactly what I want to study. Most safety research
             assumes a context, regulatory and linguistic and economic, that is not this one. I
             would rather examine the failure modes of systems I am actually building than
             inherit someone else's threat model wholesale.
+          </p>
+
+          <p>
+            Some of this is measurement before it is mitigation. I built
+            <a href="https://github.com/yigagilbert/lingua-atlas" target="_blank" rel="noopener">Lingua
+            Atlas</a> because I kept needing an answer to a prior question: which languages does
+            AI actually serve, on terms someone could build on? It links Glottolog's family tree
+            to the models and datasets published on Hugging Face and resolves each model's
+            licence chain to its root. For the three countries I checked, published listings
+            overstate usable coverage six- to nine-fold. You cannot reason about whether a system
+            is safe for a language until you know whether anything serves that language at all.
           </p>
         </div>
       </div>
@@ -205,7 +216,7 @@
           <p class="eyebrow">Research interests</p>
           <h2 class="section-title">What I work on</h2>
           <p class="section-lede">
-            These overlap more than the headings suggest &mdash; most of my work sits in
+            These overlap more than the headings suggest - most of my work sits in
             the intersection of two or three of them.
           </p>
         </div>
@@ -224,7 +235,7 @@
             <p class="area__num">02</p>
             <h3 class="area__title">Agentic AI</h3>
             <p class="area__body">
-              Systems that act rather than answer &mdash; calling tools, executing transactions, taking steps for someone. What they do when an instruction is ambiguous is the interesting part.
+              Systems that act rather than answer - calling tools, executing transactions, taking steps for someone. What they do when an instruction is ambiguous is the interesting part.
             </p>
           </article>
 
@@ -248,7 +259,7 @@
             <p class="area__num">05</p>
             <h3 class="area__title">Evaluation &amp; interpretability</h3>
             <p class="area__body">
-              Honest measurement and explainable models &mdash; evaluation methodology, mechanistic interpretability, and systems whose reasoning a user can actually inspect.
+              Honest measurement and explainable models - evaluation methodology, mechanistic interpretability, and systems whose reasoning a user can actually inspect.
             </p>
           </article>
 
@@ -278,6 +289,21 @@
         </div>
 
         <div class="areas">
+
+          <article class="area">
+            <p class="area__num">Lingua Atlas</p>
+            <h3 class="area__title">Measuring what AI actually covers</h3>
+            <p class="area__body">
+              An open-source graph linking Glottolog's language family tree to the models and
+              datasets published for those languages on Hugging Face, so coverage can be
+              counted rather than claimed. Each model's licence chain is walked to its root.
+              Rust, Apache-2.0, open to contributors.
+              <br><br>
+              <a class="link-arrow" href="https://github.com/yigagilbert/lingua-atlas" target="_blank" rel="noopener">github.com/yigagilbert/lingua-atlas
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M7 17L17 7M17 7H8M17 7v9"/></svg>
+              </a>
+            </p>
+          </article>
 
           <article class="area">
             <p class="area__num">Sunbird AI</p>

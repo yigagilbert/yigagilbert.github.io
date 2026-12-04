@@ -5,7 +5,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <title>Gilbert Yiga — Machine Learning Engineer</title>
+  <title>Gilbert Yiga - Machine Learning Engineer</title>
   <meta name="description" content="Gilbert Yiga is a machine learning engineer in Kampala, Uganda. He builds production ML at Sunbird AI, works on payments integration at Moja Remit, researches AI safety at the Makerere Safe Intelligence Lab, and founded NexVox AI and Crested Haus.">
   <meta name="author" content="Gilbert Yiga">
   <link rel="canonical" href="https://yigagilbert.github.io/">
@@ -14,8 +14,8 @@
 
   <meta property="og:type" content="profile">
   <meta property="og:url" content="https://yigagilbert.github.io/">
-  <meta property="og:title" content="Gilbert Yiga — Machine Learning Engineer">
-  <meta property="og:description" content="I build machine learning systems for low-resource African languages and run them in production. I write about AI safety and how you evaluate a system before it meets real users.">
+  <meta property="og:title" content="Gilbert Yiga - Machine Learning Engineer">
+  <meta property="og:description" content="I build machine learning systems and the software that runs them in production. I write about AI safety and how you evaluate a system before it meets real users.">
   <meta property="og:image" content="https://yigagilbert.github.io/img/gilbert-yiga.jpg">
   <meta property="og:image:alt" content="Portrait of Gilbert Yiga">
   <meta name="twitter:card" content="summary_large_image">
@@ -81,9 +81,9 @@
       <div class="wrap">
         <div class="hero__grid">
           <div>
-            <p class="eyebrow">Machine Learning Engineer · Kampala, Uganda</p>
+            <p class="eyebrow">Machine Learning &amp; Software Engineer · Kampala, Uganda</p>
             <h1 class="hero__name">Gilbert Yiga</h1>
-            <p class="hero__role">I build AI systems for <em>low-resource African countries</em>, and run them in production.</p>
+            <p class="hero__role">I build machine learning systems and the <em>software that runs them in production</em>.</p>
             <p class="hero__bio">
               The part that interests me most is what comes after the model works:
               whether it is safe enough to trust where it will actually be used, and how
@@ -139,7 +139,7 @@
 
             <p>
               I also build my own things. I co-founded <strong>NexVox AI</strong>, where I am
-              CTO, and founded <strong>Crested Haus</strong> &mdash; and under Crested Haus I
+              CTO, and founded <strong>Crested Haus</strong> - and under Crested Haus I
               am building Katale AI, a WhatsApp bot that takes payments and manages stock by
               text or voice note. None of it is incidental to the day job: it is where I find
               out what actually survives contact with users.
@@ -147,7 +147,7 @@
 
             <p class="pullquote">
               Shipping a model is the easy part. Being able to say honestly how well it
-              works and where it fails is the hard part &mdash; and most of the interesting
+              works and where it fails is the hard part - and most of the interesting
               questions in AI safety start exactly there.
             </p>
 
@@ -157,14 +157,14 @@
               come with it: how to detect bias in a translation system, how to evaluate one
               honestly when it will be used in a medical or legal setting, and what alignment
               means across cultures rather than within one. In practice that means building
-              evaluation harnesses &mdash; BLEU, chrF, COMET &mdash; so there is a real
+              evaluation harnesses - BLEU, chrF, COMET - so there is a real
               number to argue with instead of a demo. I am now starting research at the
               Makerere Safe Intelligence Lab on agentic AI, finance, and what AI safety
               means in African contexts specifically.
             </p>
 
             <p>
-              I write about this as well. Not polished retrospectives &mdash; more the
+              I write about this as well. Not polished retrospectives - more the
               notes I would have wanted when I started: what breaks when you point a model
               trained on English at a language with a fraction of the data, why evaluation
               is harder than it looks, and what AI safety means when you are the person
@@ -175,7 +175,7 @@
             <p>
               Before this I built enterprise CRM systems at Pahappa, applied computer vision
               to health datasets at Emergent AI, and worked on crop-disease detection at the
-              Makerere AI Lab &mdash; which became my first two publications.
+              Makerere AI Lab - which became my first two publications.
             </p>
           </div>
 
@@ -229,9 +229,63 @@
 
           <article class="case reveal">
             <div>
-              <p class="case__index">01 / Payments infrastructure</p>
-              <h3 class="case__title">Moja Soko &mdash; cross-border B2B payment orchestration</h3>
-              <p class="case__context">Moja Remit &middot; 2026 &ndash; present</p>
+              <p class="case__index">01 / Open source</p>
+              <h3 class="case__title">Lingua Atlas - which languages does AI actually serve?</h3>
+              <p class="case__context">Rust &middot; Apache-2.0 &middot; open to contributors</p>
+              <div class="tags">
+                <span class="tag">Rust</span>
+                <span class="tag">Relate (Neo4j)</span>
+                <span class="tag">Cypher</span>
+                <span class="tag">Graph databases</span>
+                <span class="tag">Open data</span>
+                <span class="tag">CLI</span>
+              </div>
+            </div>
+            <dl class="case__body">
+              <div class="case__block">
+                <dt>Problem</dt>
+                <dd>Model cards list the languages a model supports, and researchers and funders
+                    read those lists as coverage. A listing is not coverage: a model may name
+                    1,600 languages and serve none of them well, or carry a permissive licence
+                    that its base models quietly contradict. Nobody could answer which of the
+                    world's languages AI actually serves on terms you could build on.</dd>
+              </div>
+              <div class="case__block">
+                <dt>What I did</dt>
+                <dd>Built a graph linking Glottolog's language family tree to every model and
+                    dataset published for those languages on Hugging Face, in one queryable
+                    file. Written in Rust with Relate embedded as a library - no server,
+                    no driver, no network hop. Commercial usability is resolved by walking each
+                    model's full <em>derived-from</em> chain to its root, so a clear licence
+                    sitting on a restricted base is caught rather than trusted.</dd>
+              </div>
+              <div class="case__block">
+                <dt>Outcome</dt>
+                <dd><strong>8,623 languages, 16,809 models and 7,720 datasets across 714,856
+                    relationships</strong> - and a measurable finding: listings overstate
+                    usable coverage six- to nine-fold. 87&percnt; of Uganda's languages appear on
+                    some speech-recognition model card; 12&percnt; have a targeted model whose
+                    whole licence chain clears commercial use. The repository is public and open
+                    to contributions.</dd>
+              </div>
+              <div class="case__links">
+                <a class="link-arrow" href="https://github.com/yigagilbert/lingua-atlas" target="_blank" rel="noopener">
+                  github.com/yigagilbert/lingua-atlas
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M7 17L17 7M17 7H8M17 7v9"/></svg>
+                </a>
+                <a class="link-arrow" href="https://youtu.be/i_FIPlIXu8U" target="_blank" rel="noopener">
+                  Watch the walkthrough
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M7 17L17 7M17 7H8M17 7v9"/></svg>
+                </a>
+              </div>
+            </dl>
+          </article>
+
+          <article class="case reveal">
+            <div>
+              <p class="case__index">02 / Payments infrastructure</p>
+              <h3 class="case__title">Moja Soko - cross-border B2B payment orchestration</h3>
+              <p class="case__context">Moja Remit &middot; 2026 - present</p>
               <div class="tags">
                 <span class="tag">NestJS</span>
                 <span class="tag">TypeScript</span>
@@ -245,15 +299,15 @@
             <dl class="case__body">
               <div class="case__block">
                 <dt>Problem</dt>
-                <dd>Cross-border B2B trade runs on invoices, FX and settlement spread across providers that agree on nothing &mdash; and the platform has to orchestrate all of it without ever holding the money itself.</dd>
+                <dd>Cross-border B2B trade runs on invoices, FX and settlement spread across providers that agree on nothing - and the platform has to orchestrate all of it without ever holding the money itself.</dd>
               </div>
               <div class="case__block">
                 <dt>What I did</dt>
-                <dd>Integration engineering on Moja Core, the NestJS and PostgreSQL backend behind the platform. External providers &mdash; payments, banking, marketplace sourcing, KYC and identity &mdash; sit behind typed adapter interfaces, so none of them leak into the domain. Financial state changes only through verified, signed, deduplicated webhooks and a transactional outbox, never from a browser request.</dd>
+                <dd>Integration engineering on Moja Core, the NestJS and PostgreSQL backend behind the platform. External providers - payments, banking, marketplace sourcing, KYC and identity - sit behind typed adapter interfaces, so none of them leak into the domain. Financial state changes only through verified, signed, deduplicated webhooks and a transactional outbox, never from a browser request.</dd>
               </div>
               <div class="case__block">
                 <dt>Outcome</dt>
-                <dd><strong>A non-custodial sourcing, invoicing and payment-orchestration platform running on a deployed preview</strong>, with money held as integer minor units and FX rates as scaled integers &mdash; arithmetic in BigInt, rounded once, never a float.</dd>
+                <dd><strong>A non-custodial sourcing, invoicing and payment-orchestration platform running on a deployed preview</strong>, with money held as integer minor units and FX rates as scaled integers - arithmetic in BigInt, rounded once, never a float.</dd>
               </div>
               <div class="case__links">
                 <a class="link-arrow" href="https://mojasoko.com/" target="_blank" rel="noopener">
@@ -266,8 +320,8 @@
 
           <article class="case reveal">
             <div>
-              <p class="case__index">02 / Agentic AI</p>
-              <h3 class="case__title">Katale AI &mdash; an agent that handles money without touching it</h3>
+              <p class="case__index">03 / Agentic AI</p>
+              <h3 class="case__title">Katale AI - an agent that handles money without touching it</h3>
               <p class="case__context">Crested Haus &middot; WhatsApp voice commerce agent</p>
               <div class="tags">
                 <span class="tag">TypeScript</span>
@@ -282,7 +336,7 @@
             <dl class="case__body">
               <div class="case__block">
                 <dt>Problem</dt>
-                <dd>Small merchants here sell through conversations, not storefronts. Orders arrive as voice notes, totals are done by hand, and nobody knows the week's revenue without scrolling the chat. The obvious fix &mdash; put a language model on WhatsApp &mdash; is also the obvious way to lose money.</dd>
+                <dd>Small merchants here sell through conversations, not storefronts. Orders arrive as voice notes, totals are done by hand, and nobody knows the week's revenue without scrolling the chat. The obvious fix - put a language model on WhatsApp - is also the obvious way to lose money.</dd>
               </div>
               <div class="case__block">
                 <dt>What I did</dt>
@@ -290,7 +344,7 @@
               </div>
               <div class="case__block">
                 <dt>Outcome</dt>
-                <dd><strong>Live against PayPal Sandbox, with English text and voice commerce verified end to end</strong> &mdash; orders, payments, shipment tracking, dispute evidence and merchant analytics, all driven from a WhatsApp thread.</dd>
+                <dd><strong>Live against PayPal Sandbox, with English text and voice commerce verified end to end</strong> - orders, payments, shipment tracking, dispute evidence and merchant analytics, all driven from a WhatsApp thread.</dd>
               </div>
               <div class="case__links">
                 <a class="link-arrow" href="https://kataleai.space" target="_blank" rel="noopener">
@@ -303,9 +357,9 @@
 
           <article class="case reveal">
             <div>
-              <p class="case__index">03 / Production ML</p>
+              <p class="case__index">04 / Production ML</p>
               <h3 class="case__title">Serving Sunbird's low-resource models</h3>
-              <p class="case__context">Sunbird AI &middot; 2023 &ndash; present</p>
+              <p class="case__context">Sunbird AI &middot; 2023 - present</p>
               <div class="tags">
                 <span class="tag">Python</span>
                 <span class="tag">PyTorch</span>
@@ -318,7 +372,7 @@
             <dl class="case__body">
               <div class="case__block">
                 <dt>Problem</dt>
-                <dd>Translation and speech recognition models for Ugandan languages were strong in evaluation but had no path to real users &mdash; no serving layer, no pipeline, no way to know when they degraded.</dd>
+                <dd>Translation and speech recognition models for Ugandan languages were strong in evaluation but had no path to real users - no serving layer, no pipeline, no way to know when they degraded.</dd>
               </div>
               <div class="case__block">
                 <dt>What I did</dt>
@@ -339,7 +393,7 @@
 
           <article class="case reveal">
             <div>
-              <p class="case__index">04 / Research</p>
+              <p class="case__index">05 / Research</p>
               <h3 class="case__title">Speech-to-speech translation for Luganda</h3>
               <p class="case__context">Makerere University &middot; M.Sc. dissertation</p>
               <div class="tags">
@@ -353,7 +407,7 @@
             <dl class="case__body">
               <div class="case__block">
                 <dt>Problem</dt>
-                <dd>Speech translation assumes abundant paired audio and text. For Luganda that assumption does not hold, and the safety questions &mdash; bias, mistranslation in medical or legal settings &mdash; get harder, not easier, when data is scarce.</dd>
+                <dd>Speech translation assumes abundant paired audio and text. For Luganda that assumption does not hold, and the safety questions - bias, mistranslation in medical or legal settings - get harder, not easier, when data is scarce.</dd>
               </div>
               <div class="case__block">
                 <dt>What I did</dt>
@@ -400,7 +454,7 @@
             <p class="area__role">Co-founder &amp; CTO</p>
             <h3 class="area__title">NexVox AI</h3>
             <p class="area__body">
-              AI voice agents for African markets, reachable on an ordinary phone call &mdash; no app, no
+              AI voice agents for African markets, reachable on an ordinary phone call - no app, no
               internet, no smartphone needed. The agents run over GSM networks and work on feature phones,
               with models fine-tuned for African languages.
             </p>
@@ -419,7 +473,7 @@
             <p class="area__role">Founder</p>
             <h3 class="area__title">Crested Haus</h3>
             <p class="area__body">
-              A platform for building public pages &mdash; for creators, shops and restaurants &mdash; with
+              A platform for building public pages - for creators, shops and restaurants - with
               WhatsApp ordering, QR menus for tables, a public directory and click analytics. FastAPI
               backend, slug-based mini-sites, crafted in Kampala. It is also where
               <a href="#work">Katale AI</a> is being built.
@@ -456,7 +510,7 @@
                 <h4 class="entry__role">Systems Integration Engineer</h4>
                 <p class="entry__meta">
                   <span class="entry__org">Moja Remit</span>
-                  <span class="entry__dates">Oct 2026 — present</span>
+                  <span class="entry__dates">Oct 2026 - present</span>
                 </p>
                 <ul class="entry__points">
                   <li>Integration engineering on Moja Soko, a non-custodial cross-border B2B sourcing, invoicing and payment-orchestration platform.</li>
@@ -469,7 +523,7 @@
                 <h4 class="entry__role">Google DeepMind Fellow</h4>
                 <p class="entry__meta">
                   <span class="entry__org">Makerere University</span>
-                  <span class="entry__dates">2024 — 2026</span>
+                  <span class="entry__dates">2024 - 2026</span>
                 </p>
                 <ul class="entry__points">
                   <li>Developing an end-to-end speech-to-speech translation system for Luganda.</li>
@@ -483,7 +537,7 @@
                 <h4 class="entry__role">Software Engineer</h4>
                 <p class="entry__meta">
                   <span class="entry__org">Sunbird AI</span>
-                  <span class="entry__dates">Nov 2023 — present</span>
+                  <span class="entry__dates">Nov 2023 - present</span>
                 </p>
                 <ul class="entry__points">
                   <li>Designed and deployed production ML serving real-time translation and speech inference.</li>
@@ -497,7 +551,7 @@
                 <h4 class="entry__role">Machine Learning Engineer, part-time</h4>
                 <p class="entry__meta">
                   <span class="entry__org">Emergent AI</span>
-                  <span class="entry__dates">Apr 2024 — Feb 2025</span>
+                  <span class="entry__dates">Apr 2024 - Feb 2025</span>
                 </p>
                 <ul class="entry__points">
                   <li>Applied ML and computer vision to health-sector datasets.</li>
@@ -510,7 +564,7 @@
                 <h4 class="entry__role">Software Developer</h4>
                 <p class="entry__meta">
                   <span class="entry__org">Pahappa Ltd</span>
-                  <span class="entry__dates">Aug 2022 — Oct 2023</span>
+                  <span class="entry__dates">Aug 2022 - Oct 2023</span>
                 </p>
                 <ul class="entry__points">
                   <li>Developed enterprise CRM systems supporting business operations at scale.</li>
@@ -523,7 +577,7 @@
                 <h4 class="entry__role">Machine Learning Engineer, intern</h4>
                 <p class="entry__meta">
                   <span class="entry__org">AI Lab, Makerere University</span>
-                  <span class="entry__dates">Nov 2021 — May 2022</span>
+                  <span class="entry__dates">Nov 2021 - May 2022</span>
                 </p>
                 <ul class="entry__points">
                   <li>Developed predictive computer vision models for agricultural disease detection.</li>
@@ -563,13 +617,13 @@
               <article class="entry">
                 <h4 class="entry__role">Certifications</h4>
                 <p class="entry__meta">
-                  <span class="entry__dates">2021 — 2024</span>
+                  <span class="entry__dates">2021 - 2024</span>
                 </p>
                 <ul class="entry__points">
-                  <li>Machine Learning in Production — 2024</li>
-                  <li>Text Classification with NLP — 2024</li>
-                  <li>Human Research Protection Training, US HHS — 2024</li>
-                  <li>Mobile Development with Flutter — 2022</li>
+                  <li>Machine Learning in Production - 2024</li>
+                  <li>Text Classification with NLP - 2024</li>
+                  <li>Human Research Protection Training, US HHS - 2024</li>
+                  <li>Mobile Development with Flutter - 2022</li>
                 </ul>
               </article>
 
@@ -592,7 +646,10 @@
             <h3 class="skillset__title">Languages &amp; databases</h3>
             <div class="skillset__list">
               <span class="tag">Python</span>
+              <span class="tag">Rust</span>
               <span class="tag">SQL</span>
+              <span class="tag">Cypher</span>
+              <span class="tag">Graph databases</span>
               <span class="tag">TypeScript</span>
               <span class="tag">JavaScript</span>
               <span class="tag">Java</span>
@@ -693,7 +750,7 @@
         <h2 class="section-title">Let's talk</h2>
         <a class="contact__mail" href="mailto:gilbertyiga15@gmail.com">gilbertyiga15@gmail.com</a>
         <p class="contact__note">
-          Open to machine learning engineering roles and collaborations — particularly
+          Open to machine learning engineering roles and collaborations - particularly
           anything involving African languages, speech, or evaluating a system before it
           meets real users. Always glad to talk about AI safety.
         </p>

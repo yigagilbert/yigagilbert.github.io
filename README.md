@@ -1,12 +1,12 @@
 # yigagilbert.github.io
 
-Personal site for Gilbert Yiga — machine learning engineer, Kampala.
+Personal site for Gilbert Yiga - machine learning engineer, Kampala.
 
 Static, hand-written, no build step and no runtime dependencies.
 Served by GitHub Pages from `main`.
 
 ```
-index.html          home — hero, about, selected work, experience, skills, contact
+index.html          home - hero, about, selected work, experience, skills, contact
 research.html       research interests, current work, applied research
 publications.html   peer-reviewed publications
 css/style.css       hand-written stylesheet, design tokens at the top
@@ -15,7 +15,7 @@ img/                one photo, in WebP with a JPEG fallback
 ```
 
 The three pages share the same header, footer and stylesheet. There is no build
-step, so the header markup is duplicated in each file — change all three together.
+step, so the header markup is duplicated in each file - change all three together.
 
 ## Local preview
 
